@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+html {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: "Josefin Sans", "Montserrat", sans-serif;
+	background-color: #f0f0f0;
+}
+
+h1 {
+	text-align: center;
+	color: #787474;
+	margin-top: 25px;
+	margin-bottom: 15px;
+	font-size: 3vw;
+	letter-spacing: 3px;
+}
+
+/* .loader{
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.8);
+  z-index: 9999;
+} */
+
+.loader {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(255, 255, 255, 0.8);
+}
+
+.loader img {
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+}
+
+.image-container {
+	margin: 10px 30%;
+}
+
+.image-container img {
+	width: 100%;
+	margin-top: 5px;
+}
+
+/* Media Query: Large smartphone */
+@media screen and (max-width: 600px) {
+	.image-container {
+		margin: 10px 5%;
+	}
+	.h1 {
+		font-size: 4vw;
+	}
+}
+
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+	.image-container {
+		margin: 10px 15%;
+	}
+	.h1 {
+		font-size: 4vw;
+	}
+}
